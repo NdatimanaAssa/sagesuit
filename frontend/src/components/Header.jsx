@@ -1,10 +1,10 @@
 import React from 'react'
 
 const navigation = [
-  { label: 'Collections', href: '#collection' },
-  { label: 'Products', href: '#collection' },
+  { label: 'Collections', href: '#collections' },
   { label: 'Men', href: '#men' },
   { label: 'Women', href: '#women' },
+  { label: 'Products', href: '#products' },
   { label: 'Our story', href: '#about' },
   { label: 'Contact', href: '#contact' },
 ]
@@ -40,11 +40,6 @@ export default function Header({
 }) {
   return (
     <>
-      <div className="announcement">
-        <span>Rwanda</span>
-        <span className="announcement-divider" aria-hidden="true">·</span>
-        <span>Contemporary tailoring</span>
-      </div>
       <header className="site-header">
         <button
           className="icon-button menu-toggle"

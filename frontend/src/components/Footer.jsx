@@ -3,7 +3,8 @@ import SocialIcon from './SocialIcon.jsx'
 import { contactLinks } from '../data/contactLinks.js'
 
 const links = [
-  { label: 'Collections', href: '#collection' },
+  { label: 'Collections', href: '#collections' },
+  { label: 'Products', href: '#products' },
   { label: 'Our story', href: '#about' },
   { label: 'Tailoring', href: '#services' },
   { label: 'Contact', href: '#contact' },

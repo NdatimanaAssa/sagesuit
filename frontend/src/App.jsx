@@ -3,6 +3,7 @@ import Footer from './components/Footer.jsx'
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
 import ProductCard from './components/ProductCard.jsx'
+import ProductGallery from './components/ProductGallery.jsx'
 import SocialIcon from './components/SocialIcon.jsx'
 import { contactLinks } from './data/contactLinks.js'
 import { products } from './data/products.js'
@@ -97,11 +98,11 @@ function BagDrawer({ items, onClose, onRemove }) {
 
 function CollectionSection({ activeFilter, filteredProducts, onFilter, onReset, onAdd, searchQuery }) {
   return (
-    <section className="collection-section section-pad" id="collection">
+    <section className="collection-section section-pad" id="collection" aria-labelledby="collection-title">
       <div className="section-heading">
         <div>
           <p className="eyebrow">Discover the collection</p>
-          <h2>Timeless essentials.</h2>
+          <h2 id="collection-title">Timeless essentials.</h2>
           <p className="section-intro">Classic neutrals and expressive colours, styled for work, celebrations and everything in between.</p>
         </div>
         <a className="text-link desktop-link" href="#contact">Enquire about tailoring <span aria-hidden="true">↗</span></a>
@@ -243,7 +244,7 @@ export default function App() {
           <h2>Elegance is not what you wear.<br /><em>It is how you wear it.</em></h2>
           <p className="intro-copy">A modern approach to the art of suiting. Thoughtful in every line, confident in every detail.</p>
         </section>
-        <section className="editorial-section section-pad" aria-labelledby="editorial-title">
+        <section className="editorial-section section-pad" id="collections" aria-labelledby="editorial-title">
           <div className="section-heading">
             <div>
               <p className="eyebrow">Shop by collection</p>
@@ -279,6 +280,7 @@ export default function App() {
           onAdd={addToBag}
           searchQuery={searchQuery}
         />
+        <ProductGallery />
         <FeaturedCollections onExplore={exploreCategory} />
         <section className="about-section" id="about">
           <div className="about-photo" role="img" aria-label="Tailor working on a brown suit">
